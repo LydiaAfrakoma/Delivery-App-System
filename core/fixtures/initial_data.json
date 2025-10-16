@@ -1,0 +1,503 @@
+[
+    {
+        "model": "core.category",
+        "pk": 1,
+        "fields": {
+            "name": "Fast Foods",
+            "image": "categories/fast_food.jpg"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 2,
+        "fields": {
+            "name": "Restaurants",
+            "image": "categories/restaurant.jpeg"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 3,
+        "fields": {
+            "name": "Bakery Shops",
+            "image": "categories/bakery.jpg"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 4,
+        "fields": {
+            "name": "Coffee Shops",
+            "image": "categories/coffee.jpg"
+        }
+    },
+    {
+        "model": "core.category",
+        "pk": 5,
+        "fields": {
+            "name": "Ice Cream",
+            "image": "categories/ice_cream.jpg"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 1,
+        "fields": {
+            "name": "Pizza Man",
+            "category": 1,
+            "image": "vendors/pizza_man.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 2,
+        "fields": {
+            "name": "KFC",
+            "category": 1,
+            "image": "vendors/kfc.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 3,
+        "fields": {
+            "name": "Burger King",
+            "category": 1,
+            "image": "vendors/burger_king.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 4,
+        "fields": {
+            "name": "Papaye",
+            "category": 1,
+            "image": "vendors/papaye.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 5,
+        "fields": {
+            "name": "The Buka Restaurant",
+            "category": 2,
+            "image": "vendors/buka.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 6,
+        "fields": {
+            "name": "Treehouse Restaurant",
+            "category": 2,
+            "image": "vendors/treehouse.jpeg"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 7,
+        "fields": {
+            "name": "Little Paris",
+            "category": 3,
+            "image": "vendors/little_paris.jpeg"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 8,
+        "fields": {
+            "name": "Pink Panda Bakery",
+            "category": 3,
+            "image": "vendors/pink_panda.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 9,
+        "fields": {
+            "name": "Bake Shop Classics",
+            "category": 3,
+            "image": "vendors/bake_shop.jpeg"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 10,
+        "fields": {
+            "name": "D Café",
+            "category": 4,
+            "image": "vendors/d_cafe.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 11,
+        "fields": {
+            "name": "Theia Coffee Shop",
+            "category": 4,
+            "image": "vendors/theia.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 12,
+        "fields": {
+            "name": "Coco Coffee",
+            "category": 4,
+            "image": "vendors/coco.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 13,
+        "fields": {
+            "name": "Café Kwae",
+            "category": 4,
+            "image": "vendors/kwae.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 14,
+        "fields": {
+            "name": "Pinkberry",
+            "category": 5,
+            "image": "vendors/pinkberry.png"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 15,
+        "fields": {
+            "name": "Pinocchio Gelato Italiano",
+            "category": 5,
+            "image": "vendors/pinocchio.jpeg"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 16,
+        "fields": {
+            "name": "Frankies",
+            "category": 5,
+            "image": "vendors/frankies.jpeg"
+        }
+    },
+    {
+        "model": "core.vendor",
+        "pk": 17,
+        "fields": {
+            "name": "Snowman",
+            "category": 5,
+            "image": "vendors/snowman.png"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 1,
+        "fields": {
+            "name": "Jollof (Small)",
+            "vendor": 1,
+            "price": 50.00,
+            "image": "menu/jollof_small.jpeg",
+            "description": "Small portion of jollof rice with 2 chicken"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 2,
+        "fields": {
+            "name": "Jollof (Large)",
+            "vendor": 1,
+            "price": 80.00,
+            "image": "menu/jollof_large.jpeg",
+            "description": "Large portion of jollof rice with 3 chicken"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 3,
+        "fields": {
+            "name": "Chicken (2pc Thigh)",
+            "vendor": 1,
+            "price": 30.00,
+            "image": "menu/chicken_thigh.jpeg",
+            "description": "Two pieces of chicken thighs"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 4,
+        "fields": {
+            "name": "Chicken (5pc Wings)",
+            "vendor": 1,
+            "price": 50.00,
+            "image": "menu/chicken_wings.jpeg",
+            "description": "Five pieces of chicken wings"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 5,
+        "fields": {
+            "name": "Pizza (Margarita)",
+            "vendor": 1,
+            "price": 100.00,
+            "image": "menu/margarita.jpeg",
+            "description": "Classic margarita pizza"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 6,
+        "fields": {
+            "name": "Pizza (Four Seasons)",
+            "vendor": 1,
+            "price": 150.00,
+            "image": "menu/four_seasons.jpeg",
+            "description": "Pizza with chicken, margarita, seafood, and vegetable"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 7,
+        "fields": {
+            "name": "Chicken Burger (Small)",
+            "vendor": 2,
+            "price": 40.00,
+            "image": "menu/chicken_burger_small.jpeg",
+            "description": "Small chicken burger with frites and drink"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 8,
+        "fields": {
+            "name": "Chicken Burger (Large)",
+            "vendor": 2,
+            "price": 60.00,
+            "image": "menu/chicken_burger_large.jpeg",
+            "description": "Large chicken burger with frites and drink"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 9,
+        "fields": {
+            "name": "Chicken Bucket (12pc)",
+            "vendor": 2,
+            "price": 230.00,
+            "image": "menu/chicken_bucket.jpeg",
+            "description": "12-piece chicken bucket"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 10,
+        "fields": {
+            "name": "Chicken Strips",
+            "vendor": 2,
+            "price": 50.00,
+            "image": "menu/chicken_strips.jpeg",
+            "description": "10 Crispy chicken strips"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 11,
+        "fields": {
+            "name": "Burger",
+            "vendor": 3,
+            "price": 50.00,
+            "image": "menu/burger.jpeg",
+            "description": "Classic beef burger"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 12,
+        "fields": {
+            "name": "Cheesy Fries",
+            "vendor": 3,
+            "price": 20.00,
+            "image": "menu/fries.jpeg",
+            "description": "Crispy Cheesy fries"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 13,
+        "fields": {
+            "name": "Fried Rice",
+            "vendor": 4,
+            "price": 60.00,
+            "image": "menu/fried_rice.jpg",
+            "description": "Fried rice with salad and chicken"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 14,
+        "fields": {
+            "name": "Chicken",
+            "vendor": 4,
+            "price": 40.00,
+            "image": "menu/chicken.jpg",
+            "description": "Two Grilled chicken pieces"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 15,
+        "fields": {
+            "name": "Fufu",
+            "vendor": 5,
+            "price": 100.00,
+            "image": "menu/fufu.jpg",
+            "description": "Traditional Ghanaian Fufu with goat meat"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 16,
+        "fields": {
+            "name": "Bank",
+            "vendor": 6,
+            "price": 100.00,
+            "image": "menu/banku.jpg",
+            "description": "Banku with hot pepper and tilapia"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 17,
+        "fields": {
+            "name": "Cake",
+            "vendor": 7,
+            "price": 250.00,
+            "image": "menu/cake.jpg",
+            "description": "Charcolate strawberry cake"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 18,
+        "fields": {
+            "name": "Fudge Cake (Slice)",
+            "vendor": 8,
+            "price": 30.00,
+            "image": "menu/fudge_cake.jpg",
+            "description": "Slice of fudge cake"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 19,
+        "fields": {
+            "name": "Pastries",
+            "vendor": 9,
+            "price": 20.00,
+            "image": "menu/pastries.jpg",
+            "description": "Assorted pastries"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 20,
+        "fields": {
+            "name": "Coffee",
+            "vendor": 10,
+            "price": 25.00,
+            "image": "menu/coffee.jpg",
+            "description": "Hot coffee"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 21,
+        "fields": {
+            "name": "Brunch",
+            "vendor": 11,
+            "price": 50.00,
+            "image": "menu/brunch.jpg",
+            "description": "Brunch platter"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 22,
+        "fields": {
+            "name": "Smoothie",
+            "vendor": 14,
+            "price": 30.00,
+            "image": "menu/smoothie.jpg",
+            "description": "Fruit smoothie bowl"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 23,
+        "fields": {
+            "name": "Tea",
+            "vendor": 13,
+            "price": 20.00,
+            "image": "menu/tea.jpg",
+            "description": "Hot tea"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 24,
+        "fields": {
+            "name": "Frozen Yogurt",
+            "vendor": 14,
+            "price": 30.00,
+            "image": "menu/frozen_yogurt.jpg",
+            "description": "Frozen yogurt cup"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 25,
+        "fields": {
+            "name": "Gelato (Cone)",
+            "vendor": 15,
+            "price": 20.00,
+            "image": "menu/gelato.jpg",
+            "description": "Gelato in a cone"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 26,
+        "fields": {
+            "name": "Sundae",
+            "vendor": 16,
+            "price": 25.00,
+            "image": "menu/sundae.jpg",
+            "description": "Ice cream sundae"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 27,
+        "fields": {
+            "name": "Ice Cream (Cone)",
+            "vendor": 17,
+            "price": 15.00,
+            "image": "menu/ice_cream_cone.jpg",
+            "description": "Ice cream in a cone"
+        }
+    },
+    {
+        "model": "core.menuitem",
+        "pk": 28,
+        "fields": {
+            "name": "Ice Latte",
+            "vendor": 12,
+            "price": 15.00,
+            "image": "menu/ice_latte.jpg",
+            "description": "Ice Latte"
+        }
+    }
+]

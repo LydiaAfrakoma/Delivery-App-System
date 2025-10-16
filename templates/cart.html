@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Your Cart</h1>
+    {% if cart_items %}
+        <div class="row">
+            {% for item in cart_items %}
+                <div class="col-md-12 mb-3">
+                    <div class="card">
+                        <div class="row g-0">
+                            <div class="col-md-3">
+                                <img src="{{ item.item.image.url }}" class="img-fluid rounded-start" alt="{{ item.item.name }}" style="height: 150px; object-fit: cover;">
+                            </div>
+                            <div class="col-md-9">
+                                <div class="card-body">
+                                    <h5 class="card-title">{{ item.item.name }} - GH¢{{ item.item.price }}</h5>
+                                    <p class="card-text">Quantity: {{ item.quantity }} | Subtotal: GH¢{{ item.subtotal }}</p>
+                                    <a href="{% url 'add_to_cart' item.item.id %}" class="btn btn-sm btn-success">Add More</a>
+                                    <a href="{% url 'remove_from_cart' item.item.id %}" class="btn btn-sm btn-danger">Remove</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+        <div class="alert alert-info">
+            <h4>Total: GH¢{{ total }}</h4>
+            <a href="{% url 'checkout' %}" class="btn btn-success btn-lg">Proceed to Checkout</a>
+        </div>
+    {% else %}
+        <p>Your cart is empty. <a href="{% url 'home' %}">Continue Shopping</a></p>
+    {% endif %}
+{% endblock %}
+
+
+
+
+

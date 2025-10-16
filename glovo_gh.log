@@ -1,0 +1,223 @@
+[22/Sep/2025 22:34:58] INFO django.utils.autoreload Watching for file changes with StatReloader
+[22/Sep/2025 22:35:09] INFO django.server "GET / HTTP/1.1" 200 8414
+[22/Sep/2025 22:35:14] INFO django.server "GET /category/2/ HTTP/1.1" 200 6978
+[22/Sep/2025 22:35:16] INFO django.server "GET /vendor/6/ HTTP/1.1" 200 6697
+[22/Sep/2025 22:35:19] INFO django.server "GET /add_to_cart/16/ HTTP/1.1" 302 0
+[22/Sep/2025 22:35:19] INFO django.server "GET /vendor/6/ HTTP/1.1" 200 6985
+[22/Sep/2025 22:35:22] INFO django.server "GET /vendor/6/ HTTP/1.1" 200 6702
+[22/Sep/2025 22:35:24] INFO django.server "GET /vendor/5/ HTTP/1.1" 200 6707
+[22/Sep/2025 22:35:26] INFO django.server "GET /add_to_cart/15/ HTTP/1.1" 302 0
+[22/Sep/2025 22:35:26] INFO django.server "GET /vendor/5/ HTTP/1.1" 200 6990
+[22/Sep/2025 22:35:27] INFO django.server "GET /cart/ HTTP/1.1" 200 8334
+[22/Sep/2025 22:35:29] INFO django.server "GET /checkout/ HTTP/1.1" 200 9525
+[22/Sep/2025 22:36:19] INFO core Card Details: Number=9876543218765432, Expiry=09/26, CVV=765
+[22/Sep/2025 22:36:19] INFO core Order #7 placed by admin
+[22/Sep/2025 22:36:19] INFO django.server "POST /checkout/ HTTP/1.1" 302 0
+[22/Sep/2025 22:36:19] INFO django.server "GET /rate/7/ HTTP/1.1" 200 9263
+[22/Sep/2025 22:36:46] INFO django.server "POST /rate/7/ HTTP/1.1" 302 0
+[22/Sep/2025 22:36:46] INFO django.server "GET / HTTP/1.1" 200 8706
+[23/Sep/2025 18:26:28] INFO django.utils.autoreload Watching for file changes with StatReloader
+[23/Sep/2025 18:26:49] INFO django.server "GET / HTTP/1.1" 200 8414
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/images/delivery_logo.jpg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/categories/fast_food.jpg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/categories/restaurant.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/images/chicken_bucket.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/categories/bakery.jpg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/images/pink_panda.png HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/categories/coffee.jpg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/categories/ice_cream.jpg HTTP/1.1" 304 0
+[23/Sep/2025 18:26:50] INFO django.server "GET /media/images/jollof_large.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:19] INFO django.server "GET /category/1/ HTTP/1.1" 200 7798
+[23/Sep/2025 18:39:19] INFO django.server "GET /media/vendors/pizza_man.png HTTP/1.1" 304 0
+[23/Sep/2025 18:39:19] INFO django.server "GET /media/vendors/kfc.png HTTP/1.1" 304 0
+[23/Sep/2025 18:39:19] INFO django.server "GET /media/vendors/burger_king.png HTTP/1.1" 304 0
+[23/Sep/2025 18:39:19] INFO django.server "GET /media/vendors/papaye.png HTTP/1.1" 304 0
+[23/Sep/2025 18:39:21] INFO django.server "GET /vendor/2/ HTTP/1.1" 200 8720
+[23/Sep/2025 18:39:21] INFO django.server "GET /media/menu/chicken_burger_small.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:21] INFO django.server "GET /media/menu/chicken_burger_large.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:21] INFO django.server "GET /media/menu/chicken_strips.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:21] INFO django.server "GET /media/menu/chicken_bucket.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:22] INFO django.server "GET /add_to_cart/8/ HTTP/1.1" 302 0
+[23/Sep/2025 18:39:22] INFO django.server "GET /vendor/2/ HTTP/1.1" 200 9026
+[23/Sep/2025 18:39:39] INFO django.server "GET /vendor/2/ HTTP/1.1" 200 8725
+[23/Sep/2025 18:39:43] INFO django.server "GET /vendor/3/ HTTP/1.1" 200 7309
+[23/Sep/2025 18:39:43] INFO django.server "GET /media/menu/fries.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:43] INFO django.server "GET /media/menu/burger.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:46] INFO django.server "GET /add_to_cart/12/ HTTP/1.1" 302 0
+[23/Sep/2025 18:39:46] INFO django.server "GET /vendor/3/ HTTP/1.1" 200 7600
+[23/Sep/2025 18:39:54] INFO django.server "GET /category/3/ HTTP/1.1" 200 7432
+[23/Sep/2025 18:39:54] INFO django.server "GET /media/vendors/little_paris.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:54] INFO django.server "GET /media/vendors/pink_panda.png HTTP/1.1" 304 0
+[23/Sep/2025 18:39:54] INFO django.server "GET /media/vendors/bake_shop.jpeg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:56] INFO django.server "GET /vendor/8/ HTTP/1.1" 200 6717
+[23/Sep/2025 18:39:56] INFO django.server "GET /media/menu/fudge_cake.jpg HTTP/1.1" 304 0
+[23/Sep/2025 18:39:58] INFO django.server "GET /add_to_cart/18/ HTTP/1.1" 302 0
+[23/Sep/2025 18:39:58] INFO django.server "GET /vendor/8/ HTTP/1.1" 200 7014
+[23/Sep/2025 18:40:05] INFO django.server "GET /cart/ HTTP/1.1" 200 9464
+[23/Sep/2025 18:41:02] INFO django.server "GET /checkout/ HTTP/1.1" 200 9684
+[23/Sep/2025 18:43:14] INFO core Card Details: Number=1234567899876543, Expiry=11/27, CVV=123
+[23/Sep/2025 18:43:15] INFO core Order #8 placed by admin
+[23/Sep/2025 18:43:15] INFO django.server "POST /checkout/ HTTP/1.1" 302 0
+[23/Sep/2025 18:43:15] INFO django.server "GET /rate/8/ HTTP/1.1" 200 9263
+[23/Sep/2025 18:47:30] INFO django.server "POST /rate/8/ HTTP/1.1" 302 0
+[23/Sep/2025 18:47:30] INFO django.server "GET / HTTP/1.1" 200 8706
+[24/Sep/2025 18:46:55] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 18:47:01] INFO django.server "GET / HTTP/1.1" 200 8414
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/images/delivery_logo.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/categories/fast_food.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/categories/restaurant.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/categories/bakery.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/categories/coffee.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/images/chicken_bucket.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/categories/ice_cream.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/images/pink_panda.png HTTP/1.1" 304 0
+[24/Sep/2025 18:47:01] INFO django.server "GET /media/images/jollof_large.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:08] INFO django.server "GET /category/5/ HTTP/1.1" 200 7847
+[24/Sep/2025 18:47:08] INFO django.server "GET /media/vendors/pinkberry.png HTTP/1.1" 200 3614
+[24/Sep/2025 18:47:08] INFO django.server "GET /media/vendors/pinocchio.jpeg HTTP/1.1" 200 5959
+[24/Sep/2025 18:47:08] INFO django.server "GET /media/vendors/frankies.jpeg HTTP/1.1" 200 11682
+[24/Sep/2025 18:47:08] INFO django.server "GET /media/vendors/snowman.png HTTP/1.1" 200 5406
+[24/Sep/2025 18:47:12] INFO django.server "GET /vendor/15/ HTTP/1.1" 200 6703
+[24/Sep/2025 18:47:12] INFO django.server "GET /media/menu/gelato.jpg HTTP/1.1" 200 160393
+[24/Sep/2025 18:47:14] INFO django.server "GET /add_to_cart/25/ HTTP/1.1" 302 0
+[24/Sep/2025 18:47:14] INFO django.server "GET /vendor/15/ HTTP/1.1" 200 7000
+[24/Sep/2025 18:47:17] INFO django.server "GET /category/3/ HTTP/1.1" 200 7432
+[24/Sep/2025 18:47:17] INFO django.server "GET /media/vendors/little_paris.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:17] INFO django.server "GET /media/vendors/bake_shop.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:17] INFO django.server "GET /media/vendors/pink_panda.png HTTP/1.1" 304 0
+[24/Sep/2025 18:47:19] INFO django.server "GET /vendor/7/ HTTP/1.1" 200 6686
+[24/Sep/2025 18:47:19] INFO django.server "GET /media/menu/cake.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:21] INFO django.server "GET /add_to_cart/17/ HTTP/1.1" 302 0
+[24/Sep/2025 18:47:21] INFO django.server "GET /vendor/7/ HTTP/1.1" 200 6969
+[24/Sep/2025 18:47:23] INFO django.server "GET /category/1/ HTTP/1.1" 200 7803
+[24/Sep/2025 18:47:24] INFO django.server "GET /media/vendors/kfc.png HTTP/1.1" 304 0
+[24/Sep/2025 18:47:24] INFO django.server "GET /media/vendors/burger_king.png HTTP/1.1" 304 0
+[24/Sep/2025 18:47:24] INFO django.server "GET /media/vendors/pizza_man.png HTTP/1.1" 304 0
+[24/Sep/2025 18:47:24] INFO django.server "GET /media/vendors/papaye.png HTTP/1.1" 304 0
+[24/Sep/2025 18:47:26] INFO django.server "GET /vendor/4/ HTTP/1.1" 200 7327
+[24/Sep/2025 18:47:26] INFO django.server "GET /media/menu/chicken.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:26] INFO django.server "GET /media/menu/fried_rice.jpg HTTP/1.1" 304 0
+[24/Sep/2025 18:47:27] INFO django.server "GET /add_to_cart/13/ HTTP/1.1" 302 0
+[24/Sep/2025 18:47:28] INFO django.server "GET /vendor/4/ HTTP/1.1" 200 7616
+[24/Sep/2025 18:47:29] INFO django.server "GET /cart/ HTTP/1.1" 200 9401
+[24/Sep/2025 18:47:34] INFO django.server "GET /checkout/ HTTP/1.1" 200 11478
+[24/Sep/2025 18:53:04] INFO django.utils.autoreload C:\Users\Afrakoma Lydia\glovo_gh\core\models.py changed, reloading.
+[24/Sep/2025 18:53:05] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 18:54:20] INFO django.utils.autoreload C:\Users\Afrakoma Lydia\glovo_gh\core\views.py changed, reloading.
+[24/Sep/2025 18:54:21] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 19:49:23] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 19:49:29] INFO django.server "GET / HTTP/1.1" 200 8419
+[24/Sep/2025 19:49:47] INFO django.utils.autoreload C:\Users\Afrakoma Lydia\glovo_gh\core\views.py changed, reloading.
+[24/Sep/2025 19:49:48] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 19:49:58] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 19:50:04] INFO django.server "GET / HTTP/1.1" 200 8419
+[24/Sep/2025 19:50:12] WARNING django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+[24/Sep/2025 19:50:12] WARNING django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 5444
+[24/Sep/2025 19:53:33] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 19:53:36] INFO django.server "GET / HTTP/1.1" 200 8419
+[24/Sep/2025 19:53:38] INFO django.server "GET /cart/ HTTP/1.1" 200 9401
+[24/Sep/2025 19:53:47] INFO django.server "GET /checkout/ HTTP/1.1" 200 11855
+[24/Sep/2025 19:56:43] INFO core MTN MoMo Phone: 0244995583
+[24/Sep/2025 19:56:44] INFO core Order #9 placed by admin : Delivery and MTN MoMo
+[24/Sep/2025 19:56:44] INFO django.server "POST /checkout/ HTTP/1.1" 302 0
+[24/Sep/2025 19:56:44] INFO django.server "GET /rate/9/ HTTP/1.1" 200 9263
+[24/Sep/2025 19:57:24] INFO django.server "POST /rate/9/ HTTP/1.1" 302 0
+[24/Sep/2025 19:57:24] INFO django.server "GET / HTTP/1.1" 200 8706
+[24/Sep/2025 20:22:40] INFO django.utils.autoreload C:\Users\Afrakoma Lydia\glovo_gh\core\views.py changed, reloading.
+[24/Sep/2025 20:22:42] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 20:23:22] INFO django.server "GET / HTTP/1.1" 200 8414
+[24/Sep/2025 20:23:29] WARNING django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+[24/Sep/2025 20:23:29] WARNING django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 5444
+[24/Sep/2025 20:24:44] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 20:25:22] INFO django.server "GET / HTTP/1.1" 200 8102
+[24/Sep/2025 20:25:26] INFO django.server "GET /login/ HTTP/1.1" 200 6623
+[24/Sep/2025 20:25:38] INFO django.server "POST /login/ HTTP/1.1" 302 0
+[24/Sep/2025 20:25:38] INFO django.server "GET / HTTP/1.1" 200 8698
+[24/Sep/2025 20:25:51] INFO django.server "GET /category/2/ HTTP/1.1" 200 6978
+[24/Sep/2025 20:25:51] INFO django.server "GET /media/vendors/buka.png HTTP/1.1" 304 0
+[24/Sep/2025 20:25:51] INFO django.server "GET /media/vendors/treehouse.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:25:53] INFO django.server "GET /vendor/5/ HTTP/1.1" 200 6702
+[24/Sep/2025 20:25:53] INFO django.server "GET /media/menu/fufu.jpg HTTP/1.1" 304 0
+[24/Sep/2025 20:25:54] INFO django.server "GET /add_to_cart/15/ HTTP/1.1" 302 0
+[24/Sep/2025 20:25:54] INFO django.server "GET /vendor/5/ HTTP/1.1" 200 6990
+[24/Sep/2025 20:25:57] INFO django.server "GET /vendor/5/ HTTP/1.1" 200 6707
+[24/Sep/2025 20:25:59] INFO django.server "GET /vendor/6/ HTTP/1.1" 200 6702
+[24/Sep/2025 20:25:59] INFO django.server "GET /media/menu/banku.jpg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:01] INFO django.server "GET /add_to_cart/16/ HTTP/1.1" 302 0
+[24/Sep/2025 20:26:01] INFO django.server "GET /vendor/6/ HTTP/1.1" 200 6985
+[24/Sep/2025 20:26:03] INFO django.server "GET /vendor/6/ HTTP/1.1" 200 6702
+[24/Sep/2025 20:26:08] INFO django.server "GET /category/1/ HTTP/1.1" 200 7803
+[24/Sep/2025 20:26:12] INFO django.server "GET /vendor/1/ HTTP/1.1" 200 10021
+[24/Sep/2025 20:26:12] INFO django.server "GET /media/menu/jollof_small.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:12] INFO django.server "GET /media/menu/jollof_large.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:12] INFO django.server "GET /media/menu/margarita.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:12] INFO django.server "GET /media/menu/four_seasons.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:12] INFO django.server "GET /media/menu/chicken_thigh.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:12] INFO django.server "GET /media/menu/chicken_wings.jpeg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:15] INFO django.server "GET /add_to_cart/5/ HTTP/1.1" 302 0
+[24/Sep/2025 20:26:15] INFO django.server "GET /vendor/1/ HTTP/1.1" 200 10317
+[24/Sep/2025 20:26:21] INFO django.server "GET /category/5/ HTTP/1.1" 200 7852
+[24/Sep/2025 20:26:23] INFO django.server "GET /vendor/16/ HTTP/1.1" 200 6677
+[24/Sep/2025 20:26:23] INFO django.server "GET /media/menu/sundae.jpg HTTP/1.1" 200 52261
+[24/Sep/2025 20:26:25] INFO django.server "GET /add_to_cart/26/ HTTP/1.1" 302 0
+[24/Sep/2025 20:26:25] INFO django.server "GET /vendor/16/ HTTP/1.1" 200 6962
+[24/Sep/2025 20:26:28] INFO django.server "GET /category/3/ HTTP/1.1" 200 7432
+[24/Sep/2025 20:26:30] INFO django.server "GET /vendor/9/ HTTP/1.1" 200 6694
+[24/Sep/2025 20:26:30] INFO django.server "GET /media/menu/pastries.jpg HTTP/1.1" 304 0
+[24/Sep/2025 20:26:31] INFO django.server "GET /add_to_cart/19/ HTTP/1.1" 302 0
+[24/Sep/2025 20:26:31] INFO django.server "GET /vendor/9/ HTTP/1.1" 200 6981
+[24/Sep/2025 20:26:33] INFO django.server "GET /cart/ HTTP/1.1" 200 11480
+[24/Sep/2025 20:26:37] INFO django.server "GET /remove_from_cart/16/ HTTP/1.1" 302 0
+[24/Sep/2025 20:26:37] INFO django.server "GET /cart/ HTTP/1.1" 200 10732
+[24/Sep/2025 20:26:42] INFO django.server "GET /checkout/ HTTP/1.1" 200 12602
+[24/Sep/2025 20:28:01] INFO django.server "GET /cart/ HTTP/1.1" 200 10445
+[24/Sep/2025 20:28:05] INFO django.server "GET /remove_from_cart/15/ HTTP/1.1" 302 0
+[24/Sep/2025 20:28:05] INFO django.server "GET /cart/ HTTP/1.1" 200 9698
+[24/Sep/2025 20:28:06] INFO django.server "GET /remove_from_cart/5/ HTTP/1.1" 302 0
+[24/Sep/2025 20:28:06] INFO django.server "GET /cart/ HTTP/1.1" 200 8633
+[24/Sep/2025 20:28:08] INFO django.server "GET /remove_from_cart/26/ HTTP/1.1" 302 0
+[24/Sep/2025 20:28:08] INFO django.server "GET /cart/ HTTP/1.1" 200 7595
+[24/Sep/2025 20:28:09] INFO django.server "GET /remove_from_cart/19/ HTTP/1.1" 302 0
+[24/Sep/2025 20:28:09] INFO django.server "GET /cart/ HTTP/1.1" 200 6640
+[24/Sep/2025 20:28:14] INFO django.server "GET /category/1/ HTTP/1.1" 200 7798
+[24/Sep/2025 20:28:58] INFO django.server "GET /category/1/ HTTP/1.1" 200 7798
+[24/Sep/2025 20:29:00] INFO django.server "GET /cart/ HTTP/1.1" 200 6375
+[24/Sep/2025 20:29:06] INFO django.server "GET /category/1/ HTTP/1.1" 200 7798
+[24/Sep/2025 20:29:07] INFO django.server "GET /vendor/1/ HTTP/1.1" 200 10016
+[24/Sep/2025 20:29:09] INFO django.server "GET /add_to_cart/1/ HTTP/1.1" 302 0
+[24/Sep/2025 20:29:09] INFO django.server "GET /vendor/1/ HTTP/1.1" 200 10314
+[24/Sep/2025 20:29:11] INFO django.server "GET /cart/ HTTP/1.1" 200 7323
+[24/Sep/2025 20:29:13] INFO django.server "GET /checkout/ HTTP/1.1" 200 11625
+[24/Sep/2025 20:34:19] INFO django.server "GET / HTTP/1.1" 200 8419
+[24/Sep/2025 20:34:32] INFO django.server "GET /cart/ HTTP/1.1" 200 7323
+[24/Sep/2025 20:34:34] INFO django.server "GET /checkout/ HTTP/1.1" 200 11820
+[24/Sep/2025 20:35:53] INFO django.server "GET /checkout/ HTTP/1.1" 200 11796
+[24/Sep/2025 20:38:28] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 20:38:33] INFO django.server "GET / HTTP/1.1" 200 8419
+[24/Sep/2025 20:38:37] INFO django.server "GET /cart/ HTTP/1.1" 200 7323
+[24/Sep/2025 20:38:39] INFO django.server "GET /checkout/ HTTP/1.1" 200 11796
+[24/Sep/2025 20:59:30] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 20:59:35] INFO django.server "GET / HTTP/1.1" 200 8419
+[24/Sep/2025 20:59:42] WARNING django.request Not Found: /.well-known/appspecific/com.chrome.devtools.json
+[24/Sep/2025 20:59:42] WARNING django.server "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 5444
+[24/Sep/2025 21:00:08] INFO django.utils.autoreload Watching for file changes with StatReloader
+[24/Sep/2025 21:00:12] INFO django.server "GET / HTTP/1.1" 200 8102
+[24/Sep/2025 21:00:14] INFO django.server "GET /login/ HTTP/1.1" 200 6623
+[24/Sep/2025 21:00:27] INFO django.server "POST /login/ HTTP/1.1" 302 0
+[24/Sep/2025 21:00:27] INFO django.server "GET / HTTP/1.1" 200 8698
+[24/Sep/2025 21:00:33] INFO django.server "GET /category/3/ HTTP/1.1" 200 7427
+[24/Sep/2025 21:00:34] INFO django.server "GET /vendor/8/ HTTP/1.1" 200 6712
+[24/Sep/2025 21:00:35] INFO django.server "GET /media/menu/fudge_cake.jpg HTTP/1.1" 304 0
+[24/Sep/2025 21:00:36] INFO django.server "GET /add_to_cart/18/ HTTP/1.1" 302 0
+[24/Sep/2025 21:00:36] INFO django.server "GET /vendor/8/ HTTP/1.1" 200 7014
+[24/Sep/2025 21:00:37] INFO django.server "GET /cart/ HTTP/1.1" 200 7330
+[24/Sep/2025 21:00:39] INFO django.server "GET /checkout/ HTTP/1.1" 200 12261
+[24/Sep/2025 21:01:26] INFO core MoMo Paymnt: MTN MoMo Phone=0244995577
+[24/Sep/2025 21:01:27] INFO core Order #10 placed by admin : Pick Up, MTN MoMo
+[24/Sep/2025 21:01:27] INFO django.server "POST /checkout/ HTTP/1.1" 302 0
+[24/Sep/2025 21:01:27] INFO django.server "GET /rate/10/ HTTP/1.1" 200 9263
+[24/Sep/2025 21:02:13] INFO django.server "POST /rate/10/ HTTP/1.1" 302 0
+[24/Sep/2025 21:02:13] INFO django.server "GET / HTTP/1.1" 200 8706
+[24/Sep/2025 21:02:50] INFO django.server "GET /category/2/ HTTP/1.1" 200 6978
+[24/Sep/2025 21:03:15] INFO django.server "GET / HTTP/1.1" 200 8414
+[24/Sep/2025 21:03:18] INFO django.server "GET /?q=Treehouse+Restaurant HTTP/1.1" 200 8414

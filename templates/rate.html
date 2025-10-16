@@ -1,0 +1,48 @@
+
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Rate Your Order</h1>
+    <p>Thank you for your order! Please provide your feedback.</p>
+    <form method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="delivery_rating" class="form-label">Delivery Service Rating (1-5)</label>
+            <select name="delivery_rating" id="delivery_rating" class="form-select" required>
+                <option value="">Select rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="delivery_person_rating" class="form-label">Delivery Person Rating (1-5)</label>
+            <select name="delivery_person_rating" id="delivery_person_rating" class="form-select" required>
+                <option value="">Select rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="food_taste_rating" class="form-label">Food Taste Rating (1-5)</label>
+            <select name="food_taste_rating" id="food_taste_rating" class="form-select" required>
+                <option value="">Select rating</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="feedback" class="form-label">Feedback</label>
+            <textarea name="feedback" id="feedback" class="form-control" rows="4" placeholder="Your comments..."></textarea>
+        </div>
+        <!--{{ form.as_p }}-->
+        <button type="submit" class="btn btn-primary">Submit Feedback</button>
+    </form>
+{% endblock %}

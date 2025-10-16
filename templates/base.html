@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glovo GH</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet"> <!-- For cart icon -->
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .eye-icon { cursor: pointer; }
+        .footer { background: #f8f9fa; padding: 20px; text-align: center; }
+        .carousel-img { height: 400px; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="{% url 'home' %}">
+                <img src="/media/images/delivery_logo.jpg" alt="Glovo GH Logo" width="50"> <!-- Updated with your real logo path -->
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="categoriesDropdown">
+                            {% for category in categories %}
+                                <li><a class="dropdown-item" href="{% url 'category_vendors' category.id %}">{{ category.name }}</a></li>
+                            {% endfor %}
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" method="get" action="{% url 'home' %}">
+                    <input class="form-control me-2" type="search" name="q" placeholder="Search restaurants..." aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+                <ul class="navbar-nav ms-2">
+                    {% if user.is_authenticated %}
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'cart' %}">
+                                <i class="bi bi-cart-fill"></i> Cart 
+                                {% with cart=request.session.cart %}
+                                    {% if cart %}( {{ cart|length }} ){% endif %}
+                                {% endwith %}
+                            </a>
+                        </li>
+                        <li class="nav-item">Welcome, {{ user.username }}!</li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'logout' %}">Logout</a></li>
+                    {% else %}
+                        <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">Login</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{% url 'register' %}">Register</a></li>
+                    {% endif %}
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-4">
+        <!-- Display Messages (e.g., "Added to cart") -->
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                    {{ message }}
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            {% endfor %}
+        {% endif %}
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <div id="promoCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="/media/images/jollof_large.jpeg" class="d-block w-100 carousel-img" alt="Jollof Rice">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Delicious Ghanaian Jollof</h5>
+                    <p>Order now from Pizza Man or Papaye!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="/media/images/chicken_bucket.jpeg" class="d-block w-100 carousel-img" alt="KFC Chicken">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Crispy KFC Chicken</h5>
+                    <p>Try the 12-piece bucket for GH¢230!</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="/media/images/pink_panda.png" class="d-block w-100 carousel-img" alt="Pink Panda Cake">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Sweet Treats from Pink Panda</h5>
+                    <p>Fudge cake slice for GH¢30!</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <a href="https://instagram.com/glovo_gh">Instagram</a>
+                    <a href="https://facebook.com/glovo_gh">Facebook</a>
+                    <a href="mailto:support@glovo_gh.com">support@glovo_gh.com</a>
+                    <p>&copy; 2025 Glovo GH</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+

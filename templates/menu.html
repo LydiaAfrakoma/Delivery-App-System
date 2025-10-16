@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>{{ vendor.name }} Menu</h1>
+    <div class="row">
+        {% for item in menu %}
+            <div class="col-md-4 mb-3">
+                <div class="card">
+                    <img src="{{ item.image.url }}" class="card-img-top" alt="{{ item.name }}" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ item.name }} - GH¢{{ item.price }}</h5>
+                        <p class="card-text">{{ item.description }}</p>
+                        {% if user.is_authenticated %}
+                            <a href="{% url 'add_to_cart' item.id %}" class="btn btn-primary">Add to Cart</a>
+                        {% else %}
+                            <a href="{% url 'login' %}" class="btn btn-secondary">Login to Add</a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h1>Login</h1>
+    <form method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label>Username/Email/Phone</label>
+            <input type="text" name="username" class="form-control" required>
+        </div>
+        <div class="mb-3 position-relative">
+            <label>Password</label>
+            <input type="password" name="password" id="password" class="form-control" required>
+            <span class="eye-icon position-absolute top-50 end-0 translate-middle-y pe-3" onclick="togglePassword()">👁</span>
+        </div>
+        <button type="submit" class="btn btn-primary">Login</button>
+    </form>
+    <script>
+        function togglePassword() {
+            var x = document.getElementById("password");
+            x.type = (x.type === "password") ? "text" : "password";
+        }
+    </script>
+{% endblock %}
